@@ -58,15 +58,50 @@ A supervisor agent reads a request in plain language and routes it to a calendar
 
 ## More projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **SkillForge** · Winner, Kanz AI Showcase | Agentic system for corporate training: personalized learning paths, calendar blocking, instant grading and Excel reports. | Python, CrewAI, n8n, Calendar APIs |
-| **Council of Agents** | A CrewAI crew inspects processes and network traffic, then proposes fixes through a human-approved CLI. | Python, CrewAI, LangChain, local LLMs |
-| **Safe Eye** | Real-time driver drowsiness detection with a custom CNN and facial landmark tracking (EAR / MAR). | Python, TensorFlow, OpenCV, MediaPipe |
-| **NetResolve AI** | Runs telemetry commands, locates network failures by OSI layer and runs auto-remediation. | Python |
-| **WinGuard-PS** | Windows hardening audit with policy-driven config and JSON / HTML / CSV reports. | PowerShell 5.1 |
-| [**RAG Agent**](https://github.com/Muath477/rag-agent-notebook) | A LangChain agent that indexes a long blog post and answers multi-step questions from the retrieved passages. | LangChain, HuggingFace embeddings, OpenRouter |
-| [**Binary Trees**](https://github.com/Muath477/holbertonschool-binary_trees) | A binary tree library in C: building, traversing and measuring trees, with balance, full and perfect checks. | C89 |
+<sub>Click a card to open its code. Click a group name to expand or collapse it.</sub>
+
+<details open>
+<summary><b>AI & agents</b> &nbsp;·&nbsp; 5 projects</summary>
+<br>
+<p align="center">
+<img src="assets/cards/skillforge.svg" alt="SkillForge, winner of the Kanz AI Showcase: agentic training system (private)" width="49%">
+<img src="assets/cards/council-of-agents.svg" alt="Council of Agents: local security scanner with a CrewAI crew (private)" width="49%">
+<a href="https://github.com/Muath477/rag-agent-notebook"><img src="assets/cards/rag-agent.svg" alt="RAG Agent: LangChain agent answering from retrieved passages" width="49%"></a>
+<img src="assets/cards/safe-eye.svg" alt="Safe Eye: real-time drowsiness detection (private)" width="49%">
+<img src="assets/cards/netresolve.svg" alt="NetResolve AI: network failure analysis by OSI layer (private)" width="49%">
+</p>
+</details>
+
+<details open>
+<summary><b>Software & security</b> &nbsp;·&nbsp; 2 projects</summary>
+<br>
+<p align="center">
+<a href="https://github.com/Muath477/Camera"><img src="assets/cards/camera.svg" alt="Camera: CCTV platform for Saudi facilities with edge devices and an in-Kingdom cloud" width="49%"></a>
+<img src="assets/cards/winguard.svg" alt="WinGuard-PS: Windows hardening and threat hunting (private)" width="49%">
+</p>
+</details>
+
+<details open>
+<summary><b>Systems & C</b> &nbsp;·&nbsp; 3 projects</summary>
+<br>
+<p align="center">
+<a href="https://github.com/Muath477/holbertonschool-binary_trees"><img src="assets/cards/binary-trees.svg" alt="Binary Trees: binary tree library in C" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-low_level_programming"><img src="assets/cards/low-level.svg" alt="Low-Level Programming in C" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-shell"><img src="assets/cards/shell-scripting.svg" alt="Shell Scripting in Bash" width="49%"></a>
+</p>
+</details>
+
+<details>
+<summary><b>Holberton coursework</b> &nbsp;·&nbsp; 5 repos</summary>
+<br>
+<p align="center">
+<a href="https://github.com/Muath477/holbertonschool-core-engineering"><img src="assets/cards/core-engineering.svg" alt="Core Engineering: Python projects" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-web_back_end"><img src="assets/cards/web-back-end.svg" alt="Web Back-End projects" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-web_front_end"><img src="assets/cards/web-front-end.svg" alt="Web Front-End projects" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-sw_design_architecture"><img src="assets/cards/sw-design.svg" alt="Software Design & Architecture projects" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-interview"><img src="assets/cards/interview-prep.svg" alt="Interview Prep algorithm projects" width="49%"></a>
+</p>
+</details>
 
 ## Toolbox
 

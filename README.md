@@ -65,6 +65,8 @@ A supervisor agent reads a request in plain language and routes it to a calendar
 | **Safe Eye** | Real-time driver drowsiness detection with a custom CNN and facial landmark tracking (EAR / MAR). | Python, TensorFlow, OpenCV, MediaPipe |
 | **NetResolve AI** | Runs telemetry commands, locates network failures by OSI layer and runs auto-remediation. | Python |
 | **WinGuard-PS** | Windows hardening audit with policy-driven config and JSON / HTML / CSV reports. | PowerShell 5.1 |
+| [**RAG Agent**](https://github.com/Muath477/rag-agent-notebook) | A LangChain agent that indexes a long blog post and answers multi-step questions from the retrieved passages. | LangChain, HuggingFace embeddings, OpenRouter |
+| [**Binary Trees**](https://github.com/Muath477/holbertonschool-binary_trees) | A binary tree library in C: building, traversing and measuring trees, with balance, full and perfect checks. | C89 |
 
 ## Toolbox
 

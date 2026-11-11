@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-labelledby="t d">
+<title id="t">Muath Al-Mutairi</title>
+<desc id="d">Muath Al-Mutairi: Software Engineer, AI Engineer, Multi-Agent Systems builder. Riyadh, Saudi Arabia.</desc>
+<style>
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1C1C1E}
+.name{font-size:40px;font-weight:700;letter-spacing:-.6px}
+.role{font-size:22px;font-weight:500;fill:#4A4A4F}
+.loc{font-size:14px;fill:#4A4A4F}
+.cover{fill:#F6F4EF}
+.cur{fill:#2B4EFF;animation:blink 1s step-end infinite}
+.edge{fill:none;stroke:#1C1C1E;stroke-width:1.1;opacity:.55}
+.node{fill:#F6F4EF;stroke:#1C1C1E;stroke-width:1.25}
+.pulse{fill:#2B4EFF;opacity:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes v0{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+@keyframes m0{0%{transform:translateX(0);animation-timing-function:steps(17,end)}10%,26%{transform:translateX(198.0px);animation-timing-function:steps(17,end)}30.67%,100%{transform:translateX(0)}}
+.v0{animation:v0 10.5s step-end infinite}
+.m0{animation:m0 10.5s linear infinite}
+@keyframes v1{0%{opacity:0}33.33%{opacity:1}66.66%{opacity:1}66.67%{opacity:0}100%{opacity:0}}
+@keyframes m1{0%,33.33%{transform:translateX(0);animation-timing-function:steps(11,end)}43.33%,59.33%{transform:translateX(125.0px);animation-timing-function:steps(11,end)}64%,100%{transform:translateX(0)}}
+.v1{animation:v1 10.5s step-end infinite}
+.m1{animation:m1 10.5s linear infinite}
+@keyframes v2{0%{opacity:0}66.67%{opacity:1}99.99%{opacity:1}100%{opacity:0}100%{opacity:0}}
+@keyframes m2{0%,66.67%{transform:translateX(0);animation-timing-function:steps(27,end)}76.67%,92.67%{transform:translateX(303.0px);animation-timing-function:steps(27,end)}97.33%,100%{transform:translateX(0)}}
+.v2{animation:v2 10.5s step-end infinite}
+.m2{animation:m2 10.5s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.v1,.v2,.m0{display:none}}
+@keyframes pu{0%{transform:translate(640px,112px);opacity:0}4.99%{transform:translate(640px,112px);opacity:0}5%{transform:translate(640px,112px);opacity:1}22.2%{transform:translate(690px,92px);opacity:1}40%{transform:translate(742px,112px);opacity:1}41.2%{transform:translate(742px,112px);opacity:0}100%{transform:translate(742px,112px);opacity:0}}
+@keyframes pd{0%{transform:translate(640px,112px);opacity:0}54.99%{transform:translate(640px,112px);opacity:0}55%{transform:translate(640px,112px);opacity:1}72.2%{transform:translate(690px,132px);opacity:1}90%{transform:translate(742px,112px);opacity:1}91.2%{transform:translate(742px,112px);opacity:0}100%{transform:translate(742px,112px);opacity:0}}
+.pu{animation:pu 10.5s linear infinite}.pd{animation:pd 10.5s linear infinite}
+.pu,.pd{opacity:0}
+</style>
+<rect x="1" y="1" width="798" height="148" rx="16" fill="#F6F4EF" stroke="#DCD7CC" stroke-width="1.5"/>
+<text class="name" x="40" y="66">Muath Al-Mutairi</text>
+<g transform="translate(611,46)"><path d="M0,-6 a4.6,4.6 0 0 1 4.6,4.6 c0,3.4 -4.6,8.4 -4.6,8.4 s-4.6,-5 -4.6,-8.4 a4.6,4.6 0 0 1 4.6,-4.6 z" fill="none" stroke="#4A4A4F" stroke-width="1.3"/><circle cx="0" cy="-1.6" r="1.6" fill="#4A4A4F"/></g>
+<text class="loc" x="760" y="52" text-anchor="end">Riyadh, Saudi Arabia</text>
+<g class="v0"><text class="role" x="40" y="112" textLength="194.0" lengthAdjust="spacing">Software Engineer</text>
+<g class="m0"><rect class="cover" x="38" y="88" width="330" height="32"/><rect class="cur" x="41" y="92" width="2.5" height="25" rx="1"/></g></g>
+<g class="v1"><text class="role" x="40" y="112" textLength="121.0" lengthAdjust="spacing">AI Engineer</text>
+<g class="m1"><rect class="cover" x="38" y="88" width="330" height="32"/><rect class="cur" x="41" y="92" width="2.5" height="25" rx="1"/></g></g>
+<g class="v2"><text class="role" x="40" y="112" textLength="299.0" lengthAdjust="spacing">Multi-Agent Systems builder</text>
+<g class="m2"><rect class="cover" x="38" y="88" width="330" height="32"/><rect class="cur" x="41" y="92" width="2.5" height="25" rx="1"/></g></g>
+<path class="edge" d="M640,112 L690,92"/>
+<path class="edge" d="M640,112 L690,132"/>
+<path class="edge" d="M690,92 L742,112"/>
+<path class="edge" d="M690,132 L742,112"/>
+<circle class="node" cx="640" cy="112" r="6"/>
+<circle class="node" cx="690" cy="92" r="6"/>
+<circle class="node" cx="690" cy="132" r="6"/>
+<circle class="node" cx="742" cy="112" r="6"/>
+<g class="pu"><circle r="8" fill="#2B4EFF" opacity=".18"/><circle r="3.6" fill="#2B4EFF"/></g>
+<g class="pd"><circle r="8" fill="#2B4EFF" opacity=".18"/><circle r="3.6" fill="#2B4EFF"/></g>
+</svg>

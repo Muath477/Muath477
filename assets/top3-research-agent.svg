@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310" role="img" aria-labelledby="t d">
+<title id="t">Top-3 Research Agent</title>
+<desc id="d">User question, optional LLM query refiner, Tavily web search, fetch the top 3 results, LLM answers from their content, answer.</desc>
+<style>
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1C1C1E}
+.title{font-size:22px;font-weight:700;letter-spacing:-.2px}
+.tag{font-size:13px;fill:#4A4A4F}
+.main{font-size:16px;font-weight:600}
+.sub{font-size:13px;fill:#4A4A4F}
+.box{fill:#FCFBF8;stroke:#1C1C1E;stroke-width:1.25}
+.dash{stroke-dasharray:5 4}
+.hl{fill:#2B4EFF;fill-opacity:.07;stroke:#2B4EFF;stroke-width:2.25;opacity:0}
+.edge{fill:none;stroke:#1C1C1E;stroke-width:1.25}
+.dot{opacity:0}
+.dot .core{fill:#2B4EFF}
+.dot .halo{fill:#2B4EFF;opacity:.18}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes h0{0%,2%{opacity:0}4.5%,12%{opacity:1}14.5%,100%{opacity:0}}
+@keyframes d0{0%{transform:translate(240px,125.0px);opacity:0}9.99%{transform:translate(240px,125.0px);opacity:0}10%{transform:translate(240px,125.0px);opacity:1}16%{transform:translate(299px,125.0px);opacity:1}17.2%{transform:translate(299px,125.0px);opacity:0}100%{transform:translate(299px,125.0px);opacity:0}}
+@keyframes h1{0%,16%{opacity:0}18.5%,26%{opacity:1}28.5%,100%{opacity:0}}
+@keyframes d1{0%{transform:translate(500px,125.0px);opacity:0}23.99%{transform:translate(500px,125.0px);opacity:0}24%{transform:translate(500px,125.0px);opacity:1}30%{transform:translate(559px,125.0px);opacity:1}31.2%{transform:translate(559px,125.0px);opacity:0}100%{transform:translate(559px,125.0px);opacity:0}}
+@keyframes h2{0%,30%{opacity:0}32.5%,40%{opacity:1}42.5%,100%{opacity:0}}
+@keyframes d2{0%{transform:translate(660px,158px);opacity:0}37.99%{transform:translate(660px,158px);opacity:0}38%{transform:translate(660px,158px);opacity:1}44%{transform:translate(660px,213px);opacity:1}45.2%{transform:translate(660px,213px);opacity:0}100%{transform:translate(660px,213px);opacity:0}}
+@keyframes h3{0%,44%{opacity:0}46.5%,54%{opacity:1}56.5%,100%{opacity:0}}
+@keyframes d3{0%{transform:translate(560px,247.0px);opacity:0}51.99%{transform:translate(560px,247.0px);opacity:0}52%{transform:translate(560px,247.0px);opacity:1}58%{transform:translate(501px,247.0px);opacity:1}59.2%{transform:translate(501px,247.0px);opacity:0}100%{transform:translate(501px,247.0px);opacity:0}}
+@keyframes h4{0%,58%{opacity:0}60.5%,68%{opacity:1}70.5%,100%{opacity:0}}
+@keyframes d4{0%{transform:translate(300px,247.0px);opacity:0}65.99%{transform:translate(300px,247.0px);opacity:0}66%{transform:translate(300px,247.0px);opacity:1}72%{transform:translate(241px,247.0px);opacity:1}73.2%{transform:translate(241px,247.0px);opacity:0}100%{transform:translate(241px,247.0px);opacity:0}}
+@keyframes h5{0%,72%{opacity:0}74.5%,92%{opacity:1}94.5%,100%{opacity:0}}
+.h0{animation:h0 9s linear infinite}
+.d0{animation:d0 9s linear infinite}
+.h1{animation:h1 9s linear infinite}
+.d1{animation:d1 9s linear infinite}
+.h2{animation:h2 9s linear infinite}
+.d2{animation:d2 9s linear infinite}
+.h3{animation:h3 9s linear infinite}
+.d3{animation:d3 9s linear infinite}
+.h4{animation:h4 9s linear infinite}
+.d4{animation:d4 9s linear infinite}
+.h5{animation:h5 9s linear infinite}
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1C1C1E"/></marker></defs>
+<rect x="1" y="1" width="798" height="308" rx="16" fill="#F6F4EF" stroke="#DCD7CC" stroke-width="1.5"/>
+<text class="title" x="40" y="52">Top-3 Research Agent</text>
+<text class="tag" x="760" y="52" text-anchor="end">LangChain · Tavily · OpenRouter · Streamlit</text>
+<path class="edge" d="M240,125.0 L299,125.0" marker-end="url(#ah)"/>
+<path class="edge" d="M500,125.0 L559,125.0" marker-end="url(#ah)"/>
+<path class="edge" d="M660,158 L660,213" marker-end="url(#ah)"/>
+<path class="edge" d="M560,247.0 L501,247.0" marker-end="url(#ah)"/>
+<path class="edge" d="M300,247.0 L241,247.0" marker-end="url(#ah)"/>
+<rect class="box " x="40" y="92" width="200" height="66" rx="10"/>
+<rect class="hl h0" x="40" y="92" width="200" height="66" rx="10"/>
+<text class="main" x="140.0" y="122.0" text-anchor="middle">User question</text>
+<text class="sub" x="140.0" y="140.0" text-anchor="middle">input</text>
+<rect class="box dash" x="300" y="92" width="200" height="66" rx="10"/>
+<rect class="hl h1" x="300" y="92" width="200" height="66" rx="10"/>
+<text class="main" x="400.0" y="122.0" text-anchor="middle">Query refiner</text>
+<text class="sub" x="400.0" y="140.0" text-anchor="middle">LLM · optional</text>
+<rect class="box " x="560" y="92" width="200" height="66" rx="10"/>
+<rect class="hl h2" x="560" y="92" width="200" height="66" rx="10"/>
+<text class="main" x="660.0" y="122.0" text-anchor="middle">Tavily search</text>
+<text class="sub" x="660.0" y="140.0" text-anchor="middle">web search API</text>
+<rect class="box " x="560" y="214" width="200" height="66" rx="10"/>
+<rect class="hl h3" x="560" y="214" width="200" height="66" rx="10"/>
+<text class="main" x="660.0" y="244.0" text-anchor="middle">Fetch top 3</text>
+<text class="sub" x="660.0" y="262.0" text-anchor="middle">read page content</text>
+<rect class="box " x="300" y="214" width="200" height="66" rx="10"/>
+<rect class="hl h4" x="300" y="214" width="200" height="66" rx="10"/>
+<text class="main" x="400.0" y="244.0" text-anchor="middle">LLM answer</text>
+<text class="sub" x="400.0" y="262.0" text-anchor="middle">from fetched content</text>
+<rect class="box " x="40" y="214" width="200" height="66" rx="10"/>
+<rect class="hl h5" x="40" y="214" width="200" height="66" rx="10"/>
+<text class="main" x="140.0" y="244.0" text-anchor="middle">Answer</text>
+<text class="sub" x="140.0" y="262.0" text-anchor="middle">returned to user</text>
+<g class="dot d0"><circle class="halo" r="10"/><circle class="core" r="4.5"/></g>
+<g class="dot d1"><circle class="halo" r="10"/><circle class="core" r="4.5"/></g>
+<g class="dot d2"><circle class="halo" r="10"/><circle class="core" r="4.5"/></g>
+<g class="dot d3"><circle class="halo" r="10"/><circle class="core" r="4.5"/></g>
+<g class="dot d4"><circle class="halo" r="10"/><circle class="core" r="4.5"/></g>
+</svg>

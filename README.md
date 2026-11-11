@@ -1,32 +1,79 @@
-## Muath Al-Mutairi
+<p align="center">
+  <img src="assets/header.svg" alt="Muath Al-Mutairi · Software Engineer · AI Engineer" width="100%">
+</p>
 
-**AI Engineer** building autonomous, agent-based systems in Python.
+<p align="center">
+  <a href="https://www.linkedin.com/in/muath-almutairi-ai/"><img src="https://img.shields.io/badge/LinkedIn-muath--almutairi--ai-2B4EFF?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:moathalmuatiri@gmail.com"><img src="https://img.shields.io/badge/Email-moathalmuatiri%40gmail.com-1C1C1E?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-Software_%26_AI_Engineering_roles-4A4A4F?style=flat-square" alt="Open to Software and AI Engineering roles">
+</p>
 
-I design multi-agent systems (CrewAI, LangChain, LLMs) on a solid IT and networking foundation. Currently in the Holberton Software Engineering program at Tuwaiq Academy, covering Agentic Development, AI for Developers, and core systems engineering.
+I build software from the ground up and AI systems on top of it. I wrote a UNIX shell in C with `fork`, `execve` and `wait`, and I build multi-agent LLM systems in Python.
 
-My IT background helps me understand the systems these agents run on, which is what is driving me toward **AI Security**.
+My degree is in IT from the University of Tabuk, and I interned in IT support at Saudi Electricity Company, so I know how real systems fail. Today I'm in the Holberton Software Engineering program at Tuwaiq Academy.
 
-### Selected Work
+---
+
+## Featured work
+
+### RootIQ · 2nd Place, VentureX Hackathon
+
+A multi-agent platform for network operations. It turns a flood of NOC alerts into one incident with a root cause and a fix plan, using RAG over runbooks and vendor docs. The engineer approves every fix before it runs.
+
+<p align="center"><img src="assets/rootiq.svg" alt="RootIQ flow: alerts → monitor, correlate and diagnose agents with RAG → one incident with root cause → engineer approves → execute" width="100%"></p>
+
+### hsh · a UNIX shell written in C
+
+A command interpreter built from scratch with Sara Alshahrani: process creation with `fork`, `execve` and `wait`, PATH resolution, interactive and non-interactive modes, and the `exit` and `env` built-ins. Written to C89 and the Betty style.
+
+<p align="center"><img src="assets/hsh-demo.gif" alt="Terminal recording of hsh running ls, pwd, echo, an absolute path, an unknown command and env" width="100%"></p>
+
+<p align="center"><a href="https://github.com/Muath477/holbertonschool-simple_shell"><b>View the code →</b></a></p>
+
+### Top-3 Research Agent
+
+A LangChain agent that can refine your question, searches the web with Tavily, reads the top three results and answers from their content. Runs from the CLI or a Streamlit UI.
+
+<p align="center"><img src="assets/top3-research-agent.svg" alt="Top-3 Research Agent flow: question → query refiner → Tavily search → top 3 pages → LLM answer" width="100%"></p>
+
+<p align="center"><a href="https://github.com/Muath477/top3-research-agent"><b>View the code →</b></a></p>
+
+### Multi-Agent Personal Assistant
+
+A supervisor agent reads a request in plain language and routes it to a calendar sub-agent, an email sub-agent, or both, then combines their results.
+
+<p align="center"><img src="assets/multi-agent-assistant.svg" alt="Supervisor pattern: request → supervisor → calendar and email sub-agents → combined response" width="100%"></p>
+
+<p align="center"><a href="https://github.com/Muath477/multi-agent-personal-assistant"><b>View the code →</b></a></p>
+
+### _printf · printf rebuilt in C
+
+`%c %s %% %d %i %u %o %x %X` with variadic arguments, checked against the real `printf`.
+
+<p align="center"><img src="assets/printf-demo.gif" alt="Terminal recording of the custom _printf matching printf output" width="100%"></p>
+
+<p align="center"><a href="https://github.com/Muath477/holbertonschool-printf"><b>View the code →</b></a></p>
+
+---
+
+## More projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **Council of Agents (CoA)** | Autonomous security scanner. A multi-agent crew inspects processes and network traffic, then proposes remediation through a human-in-the-loop CLI. | Python, CrewAI, LangChain, local LLMs |
-| **SkillForge** | Agentic system that runs the corporate training lifecycle: personalized learning paths, calendar blocking, instant grading, Excel reporting. Featured in the Kanz AI Showcase. | Python, CrewAI, n8n, Calendar APIs |
-| **NetResolve AI** | Autonomous network analyst. Runs telemetry commands, locates failures by OSI layer, and executes auto-remediation. | Python |
-| **Safe Eye** | Real-time driver drowsiness detection using a custom CNN and facial landmark tracking (EAR / MAR). | Python, TensorFlow, OpenCV, MediaPipe |
-| **WinGuard-PS** | Windows hardening audit and threat hunting with policy-driven config and JSON / HTML / CSV reports. | PowerShell 5.1 |
+| **SkillForge** · Winner, Kanz AI Showcase | Agentic system for corporate training: personalized learning paths, calendar blocking, instant grading and Excel reports. | Python, CrewAI, n8n, Calendar APIs |
+| **Council of Agents** | A CrewAI crew inspects processes and network traffic, then proposes fixes through a human-approved CLI. | Python, CrewAI, LangChain, local LLMs |
+| **Safe Eye** | Real-time driver drowsiness detection with a custom CNN and facial landmark tracking (EAR / MAR). | Python, TensorFlow, OpenCV, MediaPipe |
+| **NetResolve AI** | Runs telemetry commands, locates network failures by OSI layer and runs auto-remediation. | Python |
+| **WinGuard-PS** | Windows hardening audit with policy-driven config and JSON / HTML / CSV reports. | PowerShell 5.1 |
 
-### Toolbox
+## Toolbox
 
-- **Agentic AI:** CrewAI, LangChain, LangGraph, LangSmith, n8n, RAG, vector databases, prompt engineering
-- **Languages:** Python, C, Bash, SQL, PowerShell
-- **ML and CV:** TensorFlow, OpenCV, MediaPipe, CNNs
-- **Systems:** Linux, Git, networking, IT automation
+**Software engineering** &nbsp; C · Python · OOP · Data Structures & Algorithms · TDD · SQL · REST APIs · Bash · Linux · Git
 
-### Certifications
+**AI engineering** &nbsp; LangChain · LangGraph · CrewAI · RAG · Vector databases · Prompt engineering · n8n · LangSmith
+
+**ML & computer vision** &nbsp; TensorFlow · OpenCV · MediaPipe · CNNs
+
+## Certifications
 
 AWS Certified AI Practitioner (Saudi Digital Academy with AWS) · SDAIA: Computer Vision for Developers, Developing Generative AI Solutions, AI Concepts and Advanced Applications · Kanz AI Program · Cisco Network Technician · IBM AI Literacy · McKinsey Forward
-
-### Reach me
-
-[LinkedIn](https://www.linkedin.com/in/muath-al-mutairi-5211a0361/) · moathalmuatiri@gmail.com

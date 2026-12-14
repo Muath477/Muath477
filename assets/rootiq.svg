@@ -2,26 +2,26 @@
 <title id="t">RootIQ</title>
 <desc id="d">RootIQ, 2nd place at VentureX Hackathon: a flood of network alerts converges into 16 specialized agents (monitor, correlate, diagnose with RAG over runbooks, governance) that produce one incident with root cause and fix plan; the engineer approves before execution.</desc>
 <style>
-text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1C1C1E}
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#EDEAE2}
 .title{font-size:22px;font-weight:700;letter-spacing:-.2px}
-.tag{font-size:13px;fill:#4A4A4F}
+.tag{font-size:13px;fill:#A5A199}
 .main{font-size:16px;font-weight:600}
-.sub{font-size:13px;fill:#4A4A4F}
-.box{fill:#FCFBF8;stroke:#1C1C1E;stroke-width:1.25}
+.sub{font-size:13px;fill:#A5A199}
+.box{fill:#1A1A18;stroke:#646159;stroke-width:1.25}
 .dash{stroke-dasharray:5 4}
-.hl{fill:#2B4EFF;fill-opacity:.07;stroke:#2B4EFF;stroke-width:2.25;opacity:0}
-.edge{fill:none;stroke:#1C1C1E;stroke-width:1.25}
+.hl{fill:#E0A458;fill-opacity:.07;stroke:#E0A458;stroke-width:2.25;opacity:0}
+.edge{fill:none;stroke:#646159;stroke-width:1.25}
 .dot{opacity:0}
-.dot .core{fill:#2B4EFF}
-.dot .halo{fill:#2B4EFF;opacity:.18}
-.tick{fill:#1C1C1E}
-.flow{fill:none;stroke:#1C1C1E;stroke-width:1;opacity:.22}
-.spark{fill:none;stroke:#2B4EFF;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:7 300;stroke-dashoffset:7}
-.chip{fill:#FCFBF8;stroke:#1C1C1E;stroke-width:1.1}
-.grp{fill:none;stroke:#1C1C1E;stroke-width:1.1;stroke-dasharray:4 4}
-.chev{fill:none;stroke:#4A4A4F;stroke-width:1.25}
+.dot .core{fill:#E0A458}
+.dot .halo{fill:#E0A458;opacity:.18}
+.tick{fill:#A5A199}
+.flow{fill:none;stroke:#646159;stroke-width:1;opacity:.5}
+.spark{fill:none;stroke:#E0A458;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:7 300;stroke-dashoffset:7}
+.chip{fill:#1A1A18;stroke:#646159;stroke-width:1.1}
+.grp{fill:none;stroke:#646159;stroke-width:1.1;stroke-dasharray:4 4}
+.chev{fill:none;stroke:#8A867E;stroke-width:1.25}
 .chipt{font-size:15px;font-weight:600}
-.check{fill:none;stroke:#2B4EFF;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.check{fill:none;stroke:#E0A458;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:0}
 @keyframes tk{0%,100%{opacity:.3}50%{opacity:1}}
 .tk0{animation:tk 1.25s ease-in-out 0.00s infinite}
 .tk1{animation:tk 1.25s ease-in-out -0.31s infinite}
@@ -68,8 +68,8 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1
 .dEx{animation:dEx 10s linear infinite}
 .hEx{animation:hEx 10s linear infinite}
 </style>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1C1C1E"/></marker></defs>
-<rect x="1" y="1" width="798" height="338" rx="16" fill="#F6F4EF" stroke="#DCD7CC" stroke-width="1.5"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#EDEAE2"/></marker></defs>
+<rect x="1" y="1" width="798" height="338" rx="16" fill="#111110" stroke="#646159" stroke-width="1.5"/>
 <text class="title" x="40" y="48" style="font-size:24px">RootIQ</text>
 <text class="sub" x="40" y="70" style="font-size:14px">2nd Place · VentureX Hackathon</text>
 <text class="tag" x="770" y="48" text-anchor="end">Multi-agent NOC platform</text>

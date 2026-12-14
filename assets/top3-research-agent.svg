@@ -2,18 +2,18 @@
 <title id="t">Top-3 Research Agent</title>
 <desc id="d">User question, optional LLM query refiner, Tavily web search, fetch the top 3 results, LLM answers from their content, answer.</desc>
 <style>
-text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1C1C1E}
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#EDEAE2}
 .title{font-size:22px;font-weight:700;letter-spacing:-.2px}
-.tag{font-size:13px;fill:#4A4A4F}
+.tag{font-size:13px;fill:#A5A199}
 .main{font-size:16px;font-weight:600}
-.sub{font-size:13px;fill:#4A4A4F}
-.box{fill:#FCFBF8;stroke:#1C1C1E;stroke-width:1.25}
+.sub{font-size:13px;fill:#A5A199}
+.box{fill:#1A1A18;stroke:#646159;stroke-width:1.25}
 .dash{stroke-dasharray:5 4}
-.hl{fill:#2B4EFF;fill-opacity:.07;stroke:#2B4EFF;stroke-width:2.25;opacity:0}
-.edge{fill:none;stroke:#1C1C1E;stroke-width:1.25}
+.hl{fill:#E0A458;fill-opacity:.07;stroke:#E0A458;stroke-width:2.25;opacity:0}
+.edge{fill:none;stroke:#646159;stroke-width:1.25}
 .dot{opacity:0}
-.dot .core{fill:#2B4EFF}
-.dot .halo{fill:#2B4EFF;opacity:.18}
+.dot .core{fill:#E0A458}
+.dot .halo{fill:#E0A458;opacity:.18}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 @keyframes h0{0%,2%{opacity:0}4.5%,12%{opacity:1}14.5%,100%{opacity:0}}
@@ -39,8 +39,8 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#1
 .d4{animation:d4 9s linear infinite}
 .h5{animation:h5 9s linear infinite}
 </style>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#1C1C1E"/></marker></defs>
-<rect x="1" y="1" width="798" height="308" rx="16" fill="#F6F4EF" stroke="#DCD7CC" stroke-width="1.5"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#EDEAE2"/></marker></defs>
+<rect x="1" y="1" width="798" height="308" rx="16" fill="#111110" stroke="#646159" stroke-width="1.5"/>
 <text class="title" x="40" y="52">Top-3 Research Agent</text>
 <text class="tag" x="760" y="52" text-anchor="end">LangChain · Tavily · OpenRouter · Streamlit</text>
 <path class="edge" d="M240,125.0 L299,125.0" marker-end="url(#ah)"/>

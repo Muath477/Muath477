@@ -3,91 +3,85 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muath-almutairi-ai/"><img src="https://img.shields.io/badge/LinkedIn-muath--almutairi--ai-262521?style=flat-square&labelColor=1A1A18&logo=linkedin&logoColor=E0A458" alt="LinkedIn"></a>
-  <a href="mailto:moathalmuatiri@gmail.com"><img src="https://img.shields.io/badge/Email-moathalmuatiri%40gmail.com-262521?style=flat-square&labelColor=1A1A18&logo=gmail&logoColor=E0A458" alt="Email"></a>
-  <a href="https://dar-b.tech/ar"><img src="https://img.shields.io/badge/Darb-dar--b.tech-262521?style=flat-square&labelColor=1A1A18&logo=googlechrome&logoColor=E0A458" alt="Darb"></a>
+  <a href="https://www.linkedin.com/in/muath-almutairi-ai/"><img src="https://img.shields.io/badge/LinkedIn-muath--almutairi--ai-243044?style=flat-square&labelColor=1B2433" alt="LinkedIn: muath-almutairi-ai"></a>
+  <a href="mailto:moathalmuatiri@gmail.com"><img src="https://img.shields.io/badge/Email-moathalmuatiri%40gmail.com-243044?style=flat-square&labelColor=1B2433" alt="Email: moathalmuatiri@gmail.com"></a>
+  <a href="https://dar-b.tech/ar"><img src="https://img.shields.io/badge/Darb-dar--b.tech-243044?style=flat-square&labelColor=1B2433" alt="Darb: dar-b.tech"></a>
 </p>
 
-I build software from the ground up and AI systems on top of it. I wrote a UNIX shell in C with `fork`, `execve` and `wait`, and I build multi-agent LLM systems in Python.
+I build software in Python and C, and AI agents that ask before they act. In RootIQ an engineer approves every fix. In Toyrag you see a tool call before it runs. In Athar a specialist corrects the model's map before anyone relies on it.
 
-My degree is in IT from the University of Tabuk, and I interned in IT support at Saudi Electricity Company, so I know how real systems fail. Today I'm in the Holberton Software Engineering program at Tuwaiq Academy, and I run [Darb](https://dar-b.tech/ar), a free Arabic platform for learning engineering.
+I'm training in software engineering at Holberton School × Tuwaiq Academy in Riyadh. Before that I earned a BSc in IT from the University of Tabuk and interned in IT support at Saudi Electricity Company, where I saw how real systems fail. I also run [Darb](https://dar-b.tech/ar), a free Arabic platform for learning engineering.
 
-Open to Software Engineering and AI Engineering roles in Riyadh.
-
----
+**Open to Software Engineer and AI Engineer roles in Riyadh.** [Send me an email](mailto:moathalmuatiri@gmail.com).
 
 ## Featured work
 
-### RootIQ · 2nd Place, VentureX Hackathon
+### RootIQ
 
-A multi-agent platform for network operations. It turns a flood of NOC alerts into one incident with a ranked root cause and a fix plan, using RAG over runbooks and vendor docs. The engineer approves every fix before it runs.
+**2nd place, VentureX Hackathon.** One network fault can set off a flood of alerts. RootIQ groups them into a single incident, ranks the likely root cause and writes a fix plan from the team's runbooks and vendor docs. Nothing runs until an engineer approves it.
 
-<p align="center"><img src="assets/rootiq.svg" alt="RootIQ: a flood of network alerts converges into 16 specialized agents (monitor, correlate, diagnose with RAG over runbooks, governance) that produce one incident with a root cause and fix plan; the engineer approves before execution" width="100%"></p>
+<p align="center"><img src="assets/rootiq.svg" alt="RootIQ: a flood of network alerts goes into 16 specialized agents that monitor, correlate, diagnose with RAG over runbooks and check governance, then produce one incident with a root cause and fix plan that an engineer approves before execution" width="100%"></p>
 
-### hsh · a UNIX shell written in C
+### Toyrag
 
-A command interpreter built from scratch with Sara Alshahrani: process creation with `fork`, `execve` and `wait`, PATH resolution, interactive and non-interactive modes, and the `exit` and `env` built-ins. Written to C89 and the Betty style.
+An Arabic-first chat platform that runs on your own laptop. It uses local models through Ollama, or an API model when you choose one, and you can extend it with skills, agents, workflows and MCP servers. It's an early release, and the README lists what hasn't been tested yet.
 
-<p align="center"><img src="assets/hsh-demo.svg" alt="Terminal session: hsh runs ls, an absolute path, an unknown command that errors, env and exit" width="100%"></p>
+<p align="center"><a href="https://github.com/Muath477/ToyRag"><img src="assets/toyrag.svg" alt="Toyrag: a message goes from the browser to a FastAPI backend, then to an agent engine that uses a local Ollama model, an API model you choose, or MCP tools after you allow the call" width="100%"></a></p>
 
-<p align="center"><a href="https://github.com/Muath477/holbertonschool-simple_shell"><b>View the code →</b></a></p>
+[View the code →](https://github.com/Muath477/ToyRag)
 
-### Top-3 Research Agent
+### Athar
 
-A LangChain agent that refines your question, searches the web with Tavily, reads the top three results and answers from their content. Runs from the CLI or a Streamlit UI.
+Athar helps heritage authorities follow the condition of mud-brick walls. It turns a wall photo into a draft damage map, a specialist corrects it, and a field inspection has to happen before approval. It also checks the area around each site every week with satellite images. I led the team that built it for the agentX Riyadh hackathon.
 
-<p align="center"><img src="assets/top3-research-agent.svg" alt="User question, optional LLM query refiner, Tavily web search, fetch the top 3 results, the LLM answers from their content" width="100%"></p>
+<p align="center"><a href="https://github.com/Muath477/Athar"><img src="assets/athar.svg" alt="Athar: a wall photo has faces blurred, a model drafts a damage map, a specialist corrects it, a field inspection is required for approval, and a treatment plan comes out as PDF and CSV" width="100%"></a></p>
 
-<p align="center"><a href="https://github.com/Muath477/top3-research-agent"><b>View the code →</b></a></p>
+[View the code →](https://github.com/Muath477/Athar)
 
-### Multi-Agent Personal Assistant
+### hsh
 
-A supervisor agent reads a request in plain language and routes it to a calendar sub-agent, an email sub-agent, or both, then merges their results into one reply.
+A UNIX shell in C, written from scratch with Sara Alshahrani. It creates processes with `fork`, `execve` and `wait`, finds commands through `PATH`, and runs in interactive and non-interactive modes.
 
-<p align="center"><img src="assets/multi-agent-assistant.svg" alt="A user request goes to a supervisor agent, which routes it to a calendar sub-agent and/or an email sub-agent; each calls its own tools, and the supervisor combines the results into one response" width="100%"></p>
+<p align="center"><a href="https://github.com/Muath477/holbertonschool-simple_shell"><img src="assets/hsh-demo.svg" alt="Terminal session: hsh runs ls, an absolute path, an unknown command that errors, env and exit" width="100%"></a></p>
 
-<p align="center"><a href="https://github.com/Muath477/multi-agent-personal-assistant"><b>View the code →</b></a></p>
-
-### _printf · printf rebuilt in C
-
-`%c %s %% %d %i %u %o %x %X` with variadic arguments, checked against the real `printf`.
-
-<p align="center"><img src="assets/printf-demo.svg" alt="Terminal session: _printf compiles under C89 warnings and prints the same output and return value as printf" width="100%"></p>
-
-<p align="center"><a href="https://github.com/Muath477/holbertonschool-printf"><b>View the code →</b></a></p>
-
----
+[View the code →](https://github.com/Muath477/holbertonschool-simple_shell)
 
 ## More projects
 
-<sub>Click a card to open its code. Click a group name to expand or collapse it.</sub>
+<sub>Click a card to open the project. Click a group name to open or close it.</sub>
 
 <details open>
-<summary><b>AI & agents</b> &nbsp;·&nbsp; 5 projects</summary>
+<summary><b>AI & agents</b> &nbsp;·&nbsp; 8 projects</summary>
 <br>
 <p align="center">
-<img src="assets/cards/skillforge.svg" alt="SkillForge, winner of the Kanz AI Showcase: agentic training system, private repo" width="49%">
-<img src="assets/cards/council-of-agents.svg" alt="Council of Agents: local security scanner with a CrewAI crew, private repo" width="49%">
-<a href="https://github.com/Muath477/rag-agent-notebook"><img src="assets/cards/rag-agent.svg" alt="RAG Agent: LangChain agent answering from retrieved passages" width="49%"></a>
+<img src="assets/cards/skillforge.svg" alt="SkillForge: personalized corporate training, private repo" width="49%">
+<a href="https://github.com/Muath477/local-hero"><img src="assets/cards/local-hero.svg" alt="Local Hero: self-hosted AI chat platform with local models" width="49%"></a>
+<a href="https://github.com/Muath477/top3-research-agent"><img src="assets/cards/top3-research-agent.svg" alt="Top-3 Research Agent: answers from the top three web results" width="49%"></a>
+<a href="https://github.com/Muath477/multi-agent-personal-assistant"><img src="assets/cards/multi-agent-assistant.svg" alt="Multi-Agent Assistant: a supervisor with calendar and email agents" width="49%"></a>
+<a href="https://github.com/Muath477/rag-agent-notebook"><img src="assets/cards/rag-agent.svg" alt="RAG Agent: answers from retrieved passages" width="49%"></a>
+<img src="assets/cards/council-of-agents.svg" alt="Council of Agents: local security scanner, private repo" width="49%">
 <img src="assets/cards/safe-eye.svg" alt="Safe Eye: real-time drowsiness detection, private repo" width="49%">
 <img src="assets/cards/netresolve.svg" alt="NetResolve AI: network failure analysis by OSI layer, private repo" width="49%">
 </p>
 </details>
 
 <details open>
-<summary><b>Software & security</b> &nbsp;·&nbsp; 2 projects</summary>
+<summary><b>Software & security</b> &nbsp;·&nbsp; 4 projects</summary>
 <br>
 <p align="center">
-<a href="https://github.com/Muath477/Camera"><img src="assets/cards/camera.svg" alt="Camera: CCTV platform for Saudi facilities with edge devices and an in-Kingdom cloud" width="49%"></a>
+<a href="https://github.com/Muath477/HBntory"><img src="assets/cards/hbntory.svg" alt="HBntory: stock management with an AI question page" width="49%"></a>
+<a href="https://github.com/Muath477/Camera"><img src="assets/cards/camera.svg" alt="Camera: CCTV platform for Saudi facilities" width="49%"></a>
+<a href="https://dar-b.tech/ar"><img src="assets/cards/darb.svg" alt="Darb: free Arabic platform for learning engineering" width="49%"></a>
 <img src="assets/cards/winguard.svg" alt="WinGuard-PS: Windows hardening and threat hunting, private repo" width="49%">
 </p>
 </details>
 
 <details open>
-<summary><b>Systems & C</b> &nbsp;·&nbsp; 3 projects</summary>
+<summary><b>Systems & C</b> &nbsp;·&nbsp; 4 projects</summary>
 <br>
 <p align="center">
-<a href="https://github.com/Muath477/holbertonschool-binary_trees"><img src="assets/cards/binary-trees.svg" alt="Binary Trees: binary tree library in C" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-printf"><img src="assets/cards/printf.svg" alt="_printf: printf rebuilt in C" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-binary_trees"><img src="assets/cards/binary-trees.svg" alt="Binary Trees: tree library in C" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-low_level_programming"><img src="assets/cards/low-level.svg" alt="Low-Level Programming in C" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-shell"><img src="assets/cards/shell-scripting.svg" alt="Shell Scripting in Bash" width="49%"></a>
 </p>
@@ -100,19 +94,35 @@ A supervisor agent reads a request in plain language and routes it to a calendar
 <a href="https://github.com/Muath477/holbertonschool-core-engineering"><img src="assets/cards/core-engineering.svg" alt="Core Engineering: Python projects" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-web_back_end"><img src="assets/cards/web-back-end.svg" alt="Web Back-End projects" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-web_front_end"><img src="assets/cards/web-front-end.svg" alt="Web Front-End projects" width="49%"></a>
-<a href="https://github.com/Muath477/holbertonschool-sw_design_architecture"><img src="assets/cards/sw-design.svg" alt="Software Design and Architecture: UML diagrams and design patterns" width="49%"></a>
+<a href="https://github.com/Muath477/holbertonschool-sw_design_architecture"><img src="assets/cards/sw-design.svg" alt="Design and Architecture: UML diagrams and design patterns" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-interview"><img src="assets/cards/interview-prep.svg" alt="Interview Prep algorithm projects" width="49%"></a>
 </p>
 </details>
 
+<details>
+<summary><b>How three of them work</b> &nbsp;·&nbsp; diagrams and a demo</summary>
+<br>
+<p align="center"><img src="assets/top3-research-agent.svg" alt="Top-3 Research Agent: question, optional query refiner, Tavily search, fetch the top 3 results, answer from their content" width="100%"></p>
+<p align="center"><img src="assets/multi-agent-assistant.svg" alt="Multi-Agent Assistant: a supervisor routes the request to a calendar agent, an email agent or both, then combines the results" width="100%"></p>
+<p align="center"><img src="assets/printf-demo.svg" alt="Terminal session: _printf compiles under C89 warnings and prints the same output and return value as printf" width="100%"></p>
+</details>
+
 ## Toolbox
 
-**Software engineering** &nbsp; C · Python · OOP · Data Structures & Algorithms · TDD · SQL · REST APIs · Bash · Linux · Git
-
-**AI engineering** &nbsp; LangChain · LangGraph · CrewAI · RAG · Vector databases · Prompt engineering · n8n · LangSmith
-
-**ML & computer vision** &nbsp; TensorFlow · OpenCV · MediaPipe · CNNs
+| Area | What I use |
+|---|---|
+| Languages | Python · C · SQL · Bash |
+| Back end | FastAPI · Flask · REST APIs · MySQL · Docker · Linux · Git |
+| Front end | React · Next.js · HTML · CSS |
+| AI agents | LangGraph · LangChain · CrewAI · RAG · MCP · Ollama · Vector databases · Prompt engineering · n8n · LangSmith |
+| ML and vision | TensorFlow · OpenCV · MediaPipe · CNNs |
+| Foundations | OOP · Data structures and algorithms · TDD |
 
 ## Certifications
 
-AWS Certified AI Practitioner (Saudi Digital Academy with AWS) · SDAIA: Computer Vision for Developers, Developing Generative AI Solutions, AI Concepts and Advanced Applications · Kanz AI Program · Cisco Network Technician · IBM AI Literacy · McKinsey Forward
+- AWS Certified AI Practitioner, through Saudi Digital Academy with AWS
+- SDAIA: Computer Vision for Developers, Developing Generative AI Solutions, AI Concepts and Advanced Applications
+- Kanz AI Program
+- Cisco Network Technician
+- IBM AI Literacy
+- McKinsey Forward

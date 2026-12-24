@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="211" viewBox="0 -5 420 211" role="img" aria-labelledby="t">
+<title id="t">_printf: printf rebuilt in C with variadic arguments and checked against the real one.</title>
+<style>
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
+.title{font-size:17px;font-weight:700;fill:#E9E6F5}
+.cat{font-size:11.5px;font-weight:600;fill:#86D8C8}
+.desc{font-size:13.5px;fill:#B3BFCF}
+.chip{font-size:12px;fill:#E9E6F5}
+.award{font-size:11.5px;font-weight:700;fill:#F2CB98}
+.link{font-size:13px;font-weight:700;fill:#86D8C8}
+.private{font-size:13px;fill:#93A2B6}
+</style>
+<rect x="1" y="1" width="418" height="199" rx="14" fill="#1B2433"/>
+<path d="M1 46V15A14 14 0 0 1 15 1H405A14 14 0 0 1 419 15V46z" fill="#86D8C8" fill-opacity=".15"/>
+<rect x="1" y="1" width="418" height="199" rx="14" fill="none" stroke="#86D8C8" stroke-opacity=".65" stroke-width="1.3"/>
+<rect x="22" y="15" width="4" height="17" rx="2" fill="#86D8C8"/>
+<text x="35" y="29.5" class="title">_printf</text>
+<text x="400" y="27" class="cat" text-anchor="end">C</text>
+<text x="22" y="70" class="desc">printf rebuilt in C with variadic arguments and</text><text x="22" y="89" class="desc">checked against the real one.</text>
+<rect x="22" y="129" width="45" height="24" rx="12" fill="#243044" stroke="#3A4A60"/><text x="44.5" y="145" class="chip" text-anchor="middle">C89</text><rect x="75" y="129" width="138" height="24" rx="12" fill="#243044" stroke="#3A4A60"/><text x="144.0" y="145" class="chip" text-anchor="middle">Variadic functions</text>
+<text x="22" y="181" class="link">View code →</text>
+</svg>

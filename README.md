@@ -51,14 +51,12 @@ A UNIX shell in C, written from scratch with Sara Alshahrani. It creates process
 <sub>Click a card to open the project. Click a group name to open or close it.</sub>
 
 <details open>
-<summary><b>AI & agents</b> &nbsp;·&nbsp; 8 projects</summary>
+<summary><b>AI & agents</b> &nbsp;·&nbsp; 6 projects</summary>
 <br>
 <p align="center">
-<img src="assets/cards/skillforge.svg" alt="SkillForge: personalized corporate training, private repo" width="49%">
 <a href="https://github.com/Muath477/local-hero"><img src="assets/cards/local-hero.svg" alt="Local Hero: self-hosted AI chat platform with local models" width="49%"></a>
 <a href="https://github.com/Muath477/top3-research-agent"><img src="assets/cards/top3-research-agent.svg" alt="Top-3 Research Agent: answers from the top three web results" width="49%"></a>
 <a href="https://github.com/Muath477/multi-agent-personal-assistant"><img src="assets/cards/multi-agent-assistant.svg" alt="Multi-Agent Assistant: a supervisor with calendar and email agents" width="49%"></a>
-<a href="https://github.com/Muath477/rag-agent-notebook"><img src="assets/cards/rag-agent.svg" alt="RAG Agent: answers from retrieved passages" width="49%"></a>
 <img src="assets/cards/council-of-agents.svg" alt="Council of Agents: local security scanner, private repo" width="49%">
 <img src="assets/cards/safe-eye.svg" alt="Safe Eye: real-time drowsiness detection, private repo" width="49%">
 <img src="assets/cards/netresolve.svg" alt="NetResolve AI: network failure analysis by OSI layer, private repo" width="49%">
@@ -66,13 +64,13 @@ A UNIX shell in C, written from scratch with Sara Alshahrani. It creates process
 </details>
 
 <details open>
-<summary><b>Software & security</b> &nbsp;·&nbsp; 4 projects</summary>
+<summary><b>Software</b> &nbsp;·&nbsp; 4 projects</summary>
 <br>
 <p align="center">
 <a href="https://github.com/Muath477/HBntory"><img src="assets/cards/hbntory.svg" alt="HBntory: stock management with an AI question page" width="49%"></a>
 <a href="https://github.com/Muath477/Camera"><img src="assets/cards/camera.svg" alt="Camera: CCTV platform for Saudi facilities" width="49%"></a>
 <a href="https://dar-b.tech/ar"><img src="assets/cards/darb.svg" alt="Darb: free Arabic platform for learning engineering" width="49%"></a>
-<img src="assets/cards/winguard.svg" alt="WinGuard-PS: Windows hardening and threat hunting, private repo" width="49%">
+<a href="https://github.com/Muath477/salesforce-appointment-assistant"><img src="assets/cards/salesforce-assistant.svg" alt="Appointment Assistant: books, reschedules and cancels appointments on Salesforce" width="49%"></a>
 </p>
 </details>
 
@@ -88,7 +86,7 @@ A UNIX shell in C, written from scratch with Sara Alshahrani. It creates process
 </details>
 
 <details>
-<summary><b>Holberton coursework</b> &nbsp;·&nbsp; 5 repos</summary>
+<summary><b>Coursework</b> &nbsp;·&nbsp; 6 repos</summary>
 <br>
 <p align="center">
 <a href="https://github.com/Muath477/holbertonschool-core-engineering"><img src="assets/cards/core-engineering.svg" alt="Core Engineering: Python projects" width="49%"></a>
@@ -96,6 +94,7 @@ A UNIX shell in C, written from scratch with Sara Alshahrani. It creates process
 <a href="https://github.com/Muath477/holbertonschool-web_front_end"><img src="assets/cards/web-front-end.svg" alt="Web Front-End projects" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-sw_design_architecture"><img src="assets/cards/sw-design.svg" alt="Design and Architecture: UML diagrams and design patterns" width="49%"></a>
 <a href="https://github.com/Muath477/holbertonschool-interview"><img src="assets/cards/interview-prep.svg" alt="Interview Prep algorithm projects" width="49%"></a>
+<a href="https://github.com/Muath477/rag-agent-notebook"><img src="assets/cards/rag-agent.svg" alt="RAG Agent: answers from retrieved passages" width="49%"></a>
 </p>
 </details>
 
@@ -120,7 +119,7 @@ A UNIX shell in C, written from scratch with Sara Alshahrani. It creates process
 
 ## Certifications
 
-- AWS Certified AI Practitioner, through Saudi Digital Academy with AWS
+- AWS AI Practitioner learning path, Saudi Digital Academy with AWS
 - SDAIA: Computer Vision for Developers, Developing Generative AI Solutions, AI Concepts and Advanced Applications
 - Kanz AI Program
 - Cisco Network Technician

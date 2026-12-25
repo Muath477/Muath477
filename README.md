@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Muath Al-Mutairi · Software Engineer · AI Engineer · Riyadh, Saudi Arabia" width="100%">
+  <img src="assets/header.webp" alt="Muath Al-Mutairi · Software Engineer · AI Engineer · Riyadh, Saudi Arabia" width="100%">
 </p>
 
 <p align="center">

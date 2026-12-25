@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.webp" alt="Muath Al-Mutairi · Software Engineer · AI Engineer · Riyadh, Saudi Arabia" width="100%">
+  <img src="assets/header.webp" alt="Software Engineer and AI Engineer, building AI agents that ask before they act: a pipeline from request to plan to tools to approve to ship, where approve is the highlighted step, over Python, C, FastAPI, React, Next.js, LangGraph, RAG and Docker" width="100%">
 </p>
 
 <p align="center">

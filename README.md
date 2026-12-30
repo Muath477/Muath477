@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/header.webp" alt="Muath Al-Mutairi · Software Engineer · AI Engineer · Riyadh, Saudi Arabia" width="100%">
+  <img src="assets/header.webp" alt="Muath Al-Mutairi · Software Engineer | AI Systems &amp; Agents · Building AI agents that ask before they act" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muath-almutairi-ai/"><img src="https://img.shields.io/badge/LinkedIn-muath--almutairi--ai-243044?style=flat-square&labelColor=1B2433" alt="LinkedIn: muath-almutairi-ai"></a>
-  <a href="mailto:moathalmuatiri@gmail.com"><img src="https://img.shields.io/badge/Email-moathalmuatiri%40gmail.com-243044?style=flat-square&labelColor=1B2433" alt="Email: moathalmuatiri@gmail.com"></a>
-  <a href="https://dar-b.tech/ar"><img src="https://img.shields.io/badge/Darb-dar--b.tech-243044?style=flat-square&labelColor=1B2433" alt="Darb: dar-b.tech"></a>
+  <a href="https://www.linkedin.com/in/muath-almutairi-ai/"><img src="https://img.shields.io/badge/LinkedIn-muath--almutairi--ai-F2EEE5?style=flat-square&labelColor=A3472B" alt="LinkedIn: muath-almutairi-ai"></a>
+  <a href="mailto:moathalmuatiri@gmail.com"><img src="https://img.shields.io/badge/Email-moathalmuatiri%40gmail.com-F2EEE5?style=flat-square&labelColor=A3472B" alt="Email: moathalmuatiri@gmail.com"></a>
+  <a href="https://dar-b.tech/ar"><img src="https://img.shields.io/badge/Darb-dar--b.tech-F2EEE5?style=flat-square&labelColor=A3472B" alt="Darb: dar-b.tech"></a>
 </p>
 
 I build software in Python and C, and AI agents that ask before they act. In RootIQ an engineer approves every fix. In Toyrag you see a tool call before it runs. In Athar a specialist corrects the model's map before anyone relies on it.

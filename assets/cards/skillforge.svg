@@ -2,21 +2,21 @@
 <title id="t">SkillForge: Plans personalized training for companies, books it in the calendar, grades it and reports in Excel.</title>
 <style>
 text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
-.title{font-size:17px;font-weight:700;fill:#E9E6F5}
-.cat{font-size:11.5px;font-weight:600;fill:#B7A4F2}
-.desc{font-size:13.5px;fill:#B3BFCF}
-.chip{font-size:12px;fill:#E9E6F5}
-.award{font-size:11.5px;font-weight:700;fill:#F2CB98}
-.link{font-size:13px;font-weight:700;fill:#B7A4F2}
-.private{font-size:13px;fill:#93A2B6}
+.title{font-size:17px;font-weight:700;fill:#22201C}
+.cat{font-size:11.5px;font-weight:600;fill:#A3472B}
+.desc{font-size:13.5px;fill:#5F5850}
+.chip{font-size:12px;fill:#22201C}
+.award{font-size:11.5px;font-weight:700;fill:#8F5A12}
+.link{font-size:13px;font-weight:700;fill:#A3472B}
+.private{font-size:13px;fill:#6F675E}
 </style>
-<rect x="1" y="1" width="418" height="199" rx="14" fill="#1B2433"/>
-<path d="M1 46V15A14 14 0 0 1 15 1H405A14 14 0 0 1 419 15V46z" fill="#B7A4F2" fill-opacity=".15"/>
-<rect x="1" y="1" width="418" height="199" rx="14" fill="none" stroke="#B7A4F2" stroke-opacity=".65" stroke-width="1.3"/>
-<rect x="22" y="15" width="4" height="17" rx="2" fill="#B7A4F2"/>
+<rect x="1" y="1" width="418" height="199" rx="14" fill="#F2EEE5"/>
+<path d="M1 46V15A14 14 0 0 1 15 1H405A14 14 0 0 1 419 15V46z" fill="#CE6548" fill-opacity=".15"/>
+<rect x="1" y="1" width="418" height="199" rx="14" fill="none" stroke="#CE6548" stroke-opacity=".65" stroke-width="1.3"/>
+<rect x="22" y="15" width="4" height="17" rx="2" fill="#CE6548"/>
 <text x="35" y="29.5" class="title">SkillForge</text>
-<rect x="276" y="12" width="126" height="22" rx="11" fill="#1B2433" stroke="#F2CB98" stroke-opacity=".7"/><text x="339.0" y="27" class="award" text-anchor="middle">Winner · Kanz AI</text>
+<rect x="276" y="12" width="126" height="22" rx="11" fill="#F2EEE5" stroke="#C8902F" stroke-opacity=".7"/><text x="339.0" y="27" class="award" text-anchor="middle">Winner · Kanz AI</text>
 <text x="22" y="70" class="desc">Plans personalized training for companies, books it</text><text x="22" y="89" class="desc">in the calendar, grades it and reports in Excel.</text>
-<rect x="22" y="129" width="63" height="24" rx="12" fill="#243044" stroke="#3A4A60"/><text x="53.5" y="145" class="chip" text-anchor="middle">CrewAI</text><rect x="93" y="129" width="45" height="24" rx="12" fill="#243044" stroke="#3A4A60"/><text x="115.5" y="145" class="chip" text-anchor="middle">n8n</text><rect x="146" y="129" width="63" height="24" rx="12" fill="#243044" stroke="#3A4A60"/><text x="177.5" y="145" class="chip" text-anchor="middle">Python</text>
+<rect x="22" y="129" width="63" height="24" rx="12" fill="#FBF9F5" stroke="#E1DDD2"/><text x="53.5" y="145" class="chip" text-anchor="middle">CrewAI</text><rect x="93" y="129" width="45" height="24" rx="12" fill="#FBF9F5" stroke="#E1DDD2"/><text x="115.5" y="145" class="chip" text-anchor="middle">n8n</text><rect x="146" y="129" width="63" height="24" rx="12" fill="#FBF9F5" stroke="#E1DDD2"/><text x="177.5" y="145" class="chip" text-anchor="middle">Python</text>
 <text x="22" y="181" class="private">Private repo</text>
 </svg>
